@@ -1,0 +1,36 @@
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tests et outils
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Donnees volumineuses
+data/raw/ogb/
+data/processed/ogbn_arxiv_documents.parquet
+
+# Index generes
+data/indexes/*
+!data/indexes/.gitkeep
+
+# Garder le petit fichier de demonstration traite
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/documents.parquet
+
+# Resultats generes
+outputs/*
+!outputs/.gitkeep
+
+# Notebooks temporaires
+.ipynb_checkpoints/
+
+# Configuration locale et fichiers systeme
+.env
+.DS_Store
+Thumbs.db

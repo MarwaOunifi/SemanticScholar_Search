@@ -1,0 +1,38 @@
+
+query_id,query,doc_id,relevance
+Q1,deep learning medical image analysis,D001,1
+Q1,deep learning medical image analysis,D002,0
+Q1,deep learning medical image analysis,D003,1
+Q1,deep learning medical image analysis,D004,0
+Q1,deep learning medical image analysis,D005,0
+Q1,deep learning medical image analysis,D006,0
+Q1,deep learning medical image analysis,D007,0
+Q1,deep learning medical image analysis,D008,0
+Q1,deep learning medical image analysis,D009,0
+Q1,deep learning medical image analysis,D010,0
+Q1,deep learning medical image analysis,D011,0
+Q1,deep learning medical image analysis,D012,0
+Q2,information retrieval BM25 ranking,D001,0
+Q2,information retrieval BM25 ranking,D002,0
+Q2,information retrieval BM25 ranking,D003,0
+Q2,information retrieval BM25 ranking,D004,0
+Q2,information retrieval BM25 ranking,D005,1
+Q2,information retrieval BM25 ranking,D006,0
+Q2,information retrieval BM25 ranking,D007,0
+Q2,information retrieval BM25 ranking,D008,0
+Q2,information retrieval BM25 ranking,D009,0
+Q2,information retrieval BM25 ranking,D010,0
+Q2,information retrieval BM25 ranking,D011,0
+Q2,information retrieval BM25 ranking,D012,1
+Q3,word embeddings semantic search,D001,0
+Q3,word embeddings semantic search,D002,0
+Q3,word embeddings semantic search,D003,0
+Q3,word embeddings semantic search,D004,0
+Q3,word embeddings semantic search,D005,0
+Q3,word embeddings semantic search,D006,1
+Q3,word embeddings semantic search,D007,1
+Q3,word embeddings semantic search,D008,0
+Q3,word embeddings semantic search,D009,0
+Q3,word embeddings semantic search,D010,0
+Q3,word embeddings semantic search,D011,0
+Q3,word embeddings semantic search,D012,0

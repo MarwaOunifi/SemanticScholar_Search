@@ -1,0 +1,13 @@
+doc_id,title,abstract,references
+D001,Deep learning for medical image analysis,Convolutional neural networks are used to classify medical images and support diagnosis.,D002;D003
+D002,Neural networks in computer vision,Computer vision methods use neural networks to detect objects and recognize patterns in images.,D003
+D003,Machine learning methods for cancer detection,Machine learning models analyze clinical data and imaging features for early cancer detection.,D001
+D004,Graph ranking algorithms for scientific literature,PageRank estimates the importance of nodes in a directed citation graph.,D005
+D005,Information retrieval with BM25,The BM25 ranking function estimates lexical relevance between a query and documents.,D004
+D006,Sentence embeddings for semantic search,Transformer encoders create dense vectors that represent the meaning of sentences and documents.,D001;D007
+D007,Comparing static and contextual word embeddings,FastText learns subword-aware static word vectors while contextual models represent meaning in context.,D006
+D008,Automatic keyword extraction using TextRank,TextRank applies graph centrality to word co-occurrence networks to extract salient keywords.,D004
+D009,Latent semantic analysis with singular value decomposition,LSA reduces a term-document matrix into a lower dimensional latent semantic space.,D005
+D010,Large scale data processing with Apache Spark,Apache Spark distributes data processing tasks across executors and stores intermediate datasets in columnar formats.,D011
+D011,Parquet storage for analytical workloads,Apache Parquet is a columnar file format useful for compressed analytical data storage.,D010
+D012,Personalized PageRank for recommendations,Personalized PageRank biases random walks toward selected seed nodes to find related authoritative documents.,D004;D006
